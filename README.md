@@ -15,7 +15,11 @@
 
 Если звуков нет, перезапустите Claude Code.
 
-Работает на macOS (`afplay`) и Linux (`pw-play`, `paplay` или `aplay`). Windows не поддерживается.
+Работает на:
+
+- **macOS** — `afplay`;
+- **Linux** — `pw-play`, `paplay` или `aplay`;
+- **Windows, экспериментально** — нужен [Git for Windows](https://git-scm.com/download/win), звук играет через PowerShell. На настоящей Windows пока не проверено: если не работает, откройте issue.
 
 Удалить: `/plugin uninstall warcraft-ru-sounds@warcraft-ru`
 
