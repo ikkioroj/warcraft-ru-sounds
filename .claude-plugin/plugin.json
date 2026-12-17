@@ -1,0 +1,9 @@
+{
+  "name": "warcraft-ru-sounds",
+  "version": "1.0.0",
+  "description": "Звуковые уведомления Claude Code репликами из русской озвучки Warcraft III",
+  "author": { "name": "ikkioroj" },
+  "homepage": "https://github.com/ikkioroj/warcraft-ru-sounds",
+  "repository": "https://github.com/ikkioroj/warcraft-ru-sounds",
+  "keywords": ["sounds", "notifications", "warcraft", "russian"]
+}

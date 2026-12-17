@@ -1,0 +1,12 @@
+{
+  "name": "warcraft-ru",
+  "description": "Реплики из русской озвучки Warcraft III для Claude Code",
+  "owner": { "name": "ikkioroj" },
+  "plugins": [
+    {
+      "name": "warcraft-ru-sounds",
+      "source": "./",
+      "description": "Звуковые уведомления Claude Code репликами из русской озвучки Warcraft III"
+    }
+  ]
+}
